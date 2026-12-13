@@ -1,0 +1,11 @@
+# Client package gitignore (defense-in-depth)
+.env
+.env.*
+*.env
+!.env.example
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+*.log
